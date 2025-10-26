@@ -1,10 +1,10 @@
 .logo {
-  height: 100px !important;       /* Hauteur du conteneur */
+  height: 75px !important;       /* Hauteur du conteneur */
 }
 
 .logo-img {
   width: auto !important;          /* Conserve les proportions */
-  height: 100% !important;         /* Remplit la hauteur du conteneur */
+  height: 125% !important;         /* Remplit la hauteur du conteneur */
   object-fit: contain !important;  /* S'adapte sans déformation */
 }
 .navbar .logo img {
