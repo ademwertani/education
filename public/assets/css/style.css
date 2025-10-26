@@ -1,0 +1,12 @@
+.logo {
+  height: 100px !important;       /* Hauteur du conteneur */
+}
+
+.logo-img {
+  width: auto !important;          /* Conserve les proportions */
+  height: 100% !important;         /* Remplit la hauteur du conteneur */
+  object-fit: contain !important;  /* S'adapte sans déformation */
+}
+.navbar .logo img {
+  max-height: none !important;
+}
